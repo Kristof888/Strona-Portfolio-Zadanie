@@ -1,0 +1,161 @@
+@font-face {
+  font-family: 'Poppins';
+  src: url('Poppins/Poppins-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+@font-face {
+  font-family: 'Poppins';
+  src: url('Poppins/Poppins-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+@font-face {
+  font-family: 'Poppins';
+  src: url('Poppins/Poppins-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+@font-face {
+  font-family: 'Poppins';
+  src: url('Poppins/Poppins-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+@font-face {
+  font-family: 'Poppins';
+  src: url('Poppins/Poppins-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+
+
+* {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;}
+
+header,main,footer{    display: flex;
+    flex-direction: column;}
+
+
+nav{background: rgb(31, 33, 46); 
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;           
+    padding: 1.5vh 3.5vw;
+
+}
+#logo img{transform: scale(1.2); margin-right: 5vw;transition: transform 0.2s ease;}
+#logo img:hover{transform: scale(1.35);}
+
+#navlink{display: flex; justify-content: end;
+     column-gap:2.5vw; margin-bottom:1.5vh; margin-top: 1.5vh; margin-right: 5vw;}
+
+#navlink a{color: white; text-decoration: none;}
+#navlink a:hover{color: rgb(112, 105, 105);}
+
+
+
+header {background: rgb(34, 36, 51);}
+
+header h1{margin-left: 10vw; margin-top: 3vh;
+    margin-bottom:1.5vh; color: white;}
+
+header p{margin-left: 10vw; margin-bottom:1.5vh;
+    color: gray;}
+
+header button{margin-left: 10%;background-color:rgb(201, 17, 17); color:white; 
+    width:150px;height:40px; border:none; margin-bottom:15vh }
+
+header button:hover{background-color:rgb(138, 64, 64);}
+
+
+main{background: rgb(34, 36, 51);}
+
+main section{padding: 25px; box-sizing: border-box}
+
+main #edu li{font-size: 80%;}
+main #FinTrack p{ font-size: 90%;}
+main #Bookly p {font-size: 90%;}
+
+main section h2,h4{ color:rgb(201, 17, 17);}
+
+main section ol,ul,p{color: white;scale: 0.95;}
+
+main h1{margin-left: 10vw;
+    margin-bottom:1.5vh; color:rgb(201, 17, 17);}
+
+#ms{background: rgb(31, 33, 46);
+    display:flex; flex-direction: row; flex-wrap: wrap; 
+    width: fit-content; max-width: calc(100vw - 25vw);
+
+    margin-left: 10vw; margin-bottom: 15vh;
+    padding: 50px;
+    column-gap:15vw; row-gap:10vh;}
+
+#ms section{background: rgb(70, 72, 95); 
+    width: 250px; height: 250px;}
+
+
+footer{background: rgb(34, 36, 51);}
+
+footer h1{margin-left: 10vw; 
+    margin-bottom:1.5vh; color:rgb(201, 17, 17);}
+
+footer input{color:rgb(35, 37, 58); background-color: rgb(70, 72, 95);
+    border:none; outline: none; 
+    margin-left: 10vw; 
+     width: 300px; height: 50px;}
+
+#fi::placeholder{color:rgb(35, 37, 58);} 
+
+#button2{margin-left: 10vw;  margin-bottom: 15vh;
+    background-color:rgb(201, 17, 17); color:white; 
+    width:150px;height:40px; border:none; }
+
+#button2:hover{background-color:rgb(138, 64, 64);}
+
+#social {
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  gap: 5vw;                
+  margin-bottom: 5vh;
+}
+
+
+#social a {
+  display: inline-block;
+  line-height: 0;
+}
+
+
+#social img {
+  height: 50px;
+  width: auto;
+  transition: transform 0.2s ease;
+}
+
+#social a:hover img {
+  transform: scale(1.1);
+}
